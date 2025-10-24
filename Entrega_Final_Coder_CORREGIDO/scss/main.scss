@@ -1,0 +1,23 @@
+// Bootstrap base
+@use "node_modules/bootstrap/scss/bootstrap";
+
+// Base
+@use "base/reset";
+@use "base/variables";
+@use "base/mixins";
+
+// Layout
+@use "layout/header";
+@use "layout/footer";
+@use "layout/grid";
+
+// Componentes
+@use "components/buttons";
+@use "components/cards";
+
+// Páginas
+@use "pages/home";
+@use "pages/perifericos";
+@use "pages/componentes";
+@use "pages/ayuda";
+@use "pages/ofertas";
